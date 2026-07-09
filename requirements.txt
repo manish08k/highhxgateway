@@ -1,0 +1,13 @@
+fastapi==0.139.0
+uvicorn[standard]==0.51.0
+sqlalchemy==2.0.51
+asyncpg==0.31.0
+aiosqlite==0.22.1
+redis==8.0.1
+aiokafka==0.14.0
+httpx==0.28.1
+pydantic==2.13.4
+pydantic-settings==2.14.2
+email-validator==2.3.0
+bcrypt==5.0.0
+python-multipart==0.0.32
